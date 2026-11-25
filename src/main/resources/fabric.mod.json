@@ -1,0 +1,41 @@
+{
+	"schemaVersion": 1,
+	"id": "kasaneteto",
+	"version": "${version}",
+	"name": "KasaneTeto",
+	"description": "This is an example description! Tell everyone what your mod is about!",
+	"authors": [
+		"yTka"
+	],
+	"contact": {
+		"homepage": "https://fabricmc.net/",
+		"sources": "https://github.com/FabricMC/fabric-example-mod"
+	},
+	"license": "CC0-1.0",
+	"icon": "assets/kasaneteto/icon.png",
+	"environment": "*",
+	"entrypoints": {
+		"main": [
+			"teto.modid.KasaneTeto"
+		],
+		"client": [
+			"teto.modid.client.KasaneTetoClient"
+		],
+		"fabric-datagen": [
+			"teto.modid.client.KasaneTetoDataGenerator"
+		]
+	},
+	"mixins": [
+		"kasaneteto.mixins.json",
+		{
+			"config": "kasaneteto.client.mixins.json",
+			"environment": "client"
+		}
+	],
+	"depends": {
+		"fabricloader": ">=0.19.5",
+		"minecraft": "~1.21.1",
+		"java": ">=21",
+		"fabric-api": "*"
+	}
+}
