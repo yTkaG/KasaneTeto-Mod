@@ -1,9 +1,5 @@
-# KasaneTeto
+# Kasane Teto Minecraft
 
-## Setup
+Это фанатский мод на Касане Тету в Майнкрафт под версию 1.21.1 fabric
 
-For setup instructions, please see the [Fabric Documentation page](https://docs.fabricmc.net/develop/getting-started/creating-a-project#setting-up) related to the IDE that you are using.
-
-## License
-
-This template is available under the CC0 license. Feel free to learn from it and incorporate it in your own projects.
+Пока что находится на раннем этапе разработке
